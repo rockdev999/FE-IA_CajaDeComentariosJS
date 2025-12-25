@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caja</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <div class="contenedor">
+        <header class="header">
+            <h1>Caja de Comentarios</h1>
+            <p>Comparte tu opinión</p>
+        </header>
+
+        <!-- FORMULARIO -->
+        <div class="formulario-comentario">
+            <h2>Escribe un comentario</h2>
+            <form id="formComentario">
+                <div class="form-grupo">
+                    <label for="nombre">Tu nombre:</label>
+                    <input 
+                        type="text" 
+                        id="nombre" 
+                        placeholder="Ingresa tu nombre"
+                        required
+                    >
+                </div>
+                
+                <div class="form-grupo">
+                    <label for="comentario">Comentario:</label>
+                    <textarea 
+                        id="comentario" 
+                        rows="4" 
+                        placeholder="Escribe tu comentario aquí..."
+                        required
+                    ></textarea>
+                </div>
+                
+                <button type="submit" class="btn-enviar">
+                    Publicar Comentario
+                </button>
+            </form>
+        </div>
+
+        <div class="contador">
+            <p>Total de comentarios: <span id="totalComentarios">0</span></p>
+        </div>
+
+        <div class="lista-comentarios" id="listaComentarios">
+            <!-- Los comentarios aparecerán aquí -->
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
